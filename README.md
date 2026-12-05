@@ -1,4 +1,4 @@
-<h1 data-importer="text" align="left">Hey 👋 Olá tudo bem?</h1>
+<h1 data-importer="text" align="left">Olá 👋 tudo bem?</h1>
 
 ###
 
